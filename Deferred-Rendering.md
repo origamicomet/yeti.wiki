@@ -17,3 +17,11 @@ Butane's deferred rendering implementation uses _deferred shading_ rather than _
 | Depth & Stencil | Depth            |        -        |        -        | Stencil         |
 | Render Target 0 | Diffuse (RGB)    |        -        |        -        | _Unused_        |
 | Render Target 1 | Normal (Encoded) |        -        | Roughness       | Metalicness     |
+
+or
+
+| Render Target   | Red              | Green           | Blue             | Alpha           |
+|:---------------:|:----------------:|:---------------:|:----------------:|:---------------:|
+| Depth & Stencil | Depth            |        -        |        -         | Stencil         |
+| Render Target 0 | Diffuse (YCoCg)  |        -        | Specular (YCoCg) |        -        |
+| Render Target 1 | Normal (Encoded) |        -        | Roughness        | _Unused_        |
