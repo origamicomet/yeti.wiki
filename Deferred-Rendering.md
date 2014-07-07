@@ -15,7 +15,8 @@ Butane's deferred rendering implementation uses _deferred shading_ rather than _
 The geometry-buffer is highly compressed as a memory and bandwidth optimization:
 
   * Material diffuse and specular are YCoCg encoded and sub-sampled a la ["The Compact YCoCg Frame Buffer", Mavridis and Papaioannou 2012], with heavily optimized reconstruction by leveraging _fetch4_ and _gather4_.
-  * In the future, additional material parameters will be encoded in a LUT and referenced by ID.
+  * Surface normals are encoded into two components via stereographic projection a la Crysis 3.
+  * In the future, additional material parameters, such as surface depth for SSS a la Frostbite 2, will be encoded in a texture and used by ID.
 
 
 | Render Target   | Red              | Green           | Blue             | Alpha           |
