@@ -6,11 +6,7 @@ To use forward rendering, use the appropriate _render_config_ by setting `applic
 
 ## Implementation
 
-(TODO: Describe Butane's forward rendering implementation.)
-
-### Standard
-
-(TODO: Describe forward lighting and its advantages and disadvantages.)
+(TODO: Describe Butane's forward rendering implementation and its advantages and disadvantages.)
 
 ### Spherical Harmonics
 
