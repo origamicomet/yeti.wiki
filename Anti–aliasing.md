@@ -1,1 +1,0 @@
-(TODO: Describe various anti-aliasing methods available and their respective advantages and disadvantages.)
