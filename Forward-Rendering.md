@@ -12,6 +12,8 @@ To use forward rendering, use the appropriate _render_config_ by setting `applic
 
 (TODO: Describe spherical harmonic lighting and its advantages and disadvantages.)
 
-### Tiled-Forward & Forward+
+### Tiled-forward & Forward+
 
 (TODO: Describe tiled-forward and forward+ rendering and its advantages and disadvantages.)
+
+(Tiled-forward rendering can likely be implemented in OpenGL 2.1!)
