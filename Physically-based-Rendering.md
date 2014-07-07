@@ -1,1 +1,0 @@
-(TODO: Discuss physically-based rendering and how it affects workflows in Butane.)
