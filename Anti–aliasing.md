@@ -1,0 +1,1 @@
+(TODO: Describe the various anti-aliasing methods Butane implements and their respective advantages and disadvantages.)
