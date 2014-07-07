@@ -10,15 +10,13 @@ Butane's deferred rendering implementation uses _deferred shading_ rather than _
   2. to reduce the cost of intermediary buffers; and
   3. to allow for implementation of lighting and shading in general computation shaders.
 
-### Geometry Buffer
+### Geometry-buffer
 
-| Render Target   | Red              | Green           | Blue            | Alpha           |
-|:---------------:|:----------------:|:---------------:|:---------------:|:---------------:|
-| Depth & Stencil | Depth            |        -        |        -        | Stencil         |
-| Render Target 0 | Diffuse (RGB)    |        -        |        -        | _Unused_        |
-| Render Target 1 | Normal (Encoded) |        -        | Roughness       | Metalicness     |
+The geometry-buffer is highly compressed as a memory and bandwidth optimization.
 
-or
+Material diffuse and specular are YCoCg encoded and sub-sampled a la ["The Compact YCoCg Frame Buffer", Mavridis and Papaioannou 2012], with heavily optimized reconstruction by leveraging _fetch4_ and _gather4_.
+
+In the future, additional material parameters will be encoded in a LUT and referenced by ID.
 
 | Render Target   | Red              | Green           | Blue             | Alpha           |
 |:---------------:|:----------------:|:---------------:|:----------------:|:---------------:|
