@@ -1,1 +1,1 @@
-(TODO: Develop bitbytestudios/polyswf and a Bitsquid-like user interface API.)
+(TODO: Develop PolySWF and a Bitsquid-like user interface API.)
