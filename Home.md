@@ -1,1 +1,1 @@
-Welcome to the butane wiki!
+Welcome to Yeti.
