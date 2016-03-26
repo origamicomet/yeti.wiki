@@ -6,7 +6,7 @@ TODO(mike): Overview
 
 ### Specifying the time-step policy
 
-TODO(mike): Explain
+**NOTE: The new time-step policy only takes affect after the current frame.**
 
 #### Application.set\_time\_step\_policy(*time\_step\_policy*)
 
