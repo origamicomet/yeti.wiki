@@ -1,6 +1,6 @@
 # Time-step Policies
 
-TODO(mike): Overview
+TODO: Overview
 
 ## API
 
